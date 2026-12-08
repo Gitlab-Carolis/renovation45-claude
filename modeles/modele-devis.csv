@@ -1,0 +1,7 @@
+Lot;Désignation;Quantité;Unité;PU HT (€);Total HT (€);Taux TVA
+Dépose;Dépose de l'ancienne salle de bain et évacuation des gravats;1;forfait;À COMPLÉTER;=C2*E2;À COMPLÉTER
+Plomberie;Fourniture et pose receveur extra-plat 90x120;1;u;À COMPLÉTER;=C3*E3;À COMPLÉTER
+Placo;Doublage hydrofuge BA13 sur ossature;12;m²;À COMPLÉTER;=C4*E4;À COMPLÉTER
+Carrelage;Pose faïence murale (fourniture client);18;m²;À COMPLÉTER;=C5*E5;À COMPLÉTER
+Peinture;Peinture plafond 2 couches;6;m²;À COMPLÉTER;=C6*E6;À COMPLÉTER
+;;;;Total HT;=SOMME(F2:F6);

@@ -1,0 +1,17 @@
+# Les vidéos et photos restent sur l'iPad : jamais dans le dépôt
+*.mp4
+*.mov
+*.m4v
+*.avi
+*.mkv
+*.heic
+*.jpg
+*.jpeg
+*.png
+*.wav
+*.mp3
+*.zip
+# Secrets
+.env
+*.key
+__pycache__/

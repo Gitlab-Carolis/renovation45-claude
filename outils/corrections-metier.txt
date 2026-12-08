@@ -1,0 +1,25 @@
+# Corrections automatiques des sous-titres (mot_mal_entendu => mot_juste)
+# Une ligne par correction. Les lignes qui commencent par # sont ignorées.
+# Ajoutez vos propres mots au fil des chantiers.
+placaux => placo
+placau => placo
+ipéenne => IPN
+i p n => IPN
+ragréages => ragréage
+ba treize => BA13
+bé a treize => BA13
+o s b => OSB
+v m c => VMC
+p v c => PVC
+i t e => ITE
+r g e => RGE
+plinthe s => plinthes
+faïance => faïence
+enduit de lissage => enduit de lissage
+# Erreurs relevées lors du test réel du 08/12/2026 (modèle small)
+batraise => BA13
+hydrophugeant de => hydrofuge en
+hydrophugeant => hydrofuge
+hydrophuge => hydrofuge
+torléant => à Orléans
+orléant => Orléans
